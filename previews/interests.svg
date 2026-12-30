@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="76" viewBox="0 0 1280 76" role="img" aria-label="Software development, quality assurance testing, data analytics and cybersecurity">
+  <style>
+    text { font: 29px Georgia, "Times New Roman", serif; fill: #efefee; }
+    .italic { font-style: italic; }
+    @media (prefers-reduced-motion: no-preference) {
+      .roll { animation: scroll 39s linear infinite; }
+      @keyframes scroll { to { transform: translateX(-1280px); } }
+    }
+  </style>
+  <rect width="1280" height="76" fill="#191919"/>
+  <defs>
+    <g id="interests">
+      <text x="22" y="48">Software development</text>
+      <text x="317" y="48">✳</text>
+      <text x="373" y="48" class="italic">Quality assurance testing</text>
+      <text x="700" y="48">✳</text>
+      <text x="758" y="48">Data analytics</text>
+      <text x="964" y="48">✳</text>
+      <text x="1018" y="48" class="italic">Cybersecurity</text>
+      <text x="1228" y="48">✳</text>
+    </g>
+  </defs>
+  <g class="roll">
+    <use xlink:href="#interests"/>
+    <use xlink:href="#interests" x="1280"/>
+  </g>
+</svg>
