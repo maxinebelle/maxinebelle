@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="112" height="120" viewBox="0 0 112 120" role="img" aria-label="Résumé">
+<defs>
+ <linearGradient id="paper" x2=".45" y2="1"><stop stop-color="#fbfaf7"/><stop offset="1" stop-color="#eae2d6"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2=".4"><stop stop-color="#a57137"/><stop offset=".55" stop-color="#f4d492"/><stop offset="1" stop-color="#b17f42"/></linearGradient>
+ <filter id="shade" x="-25%" y="-25%" width="150%" height="170%"><feDropShadow dy="3" dx="0" stdDeviation="2.3" flood-color="#382417" flood-opacity=".24"/></filter>
+ </defs>
+ <style>@media(prefers-reduced-motion:no-preference){.art{animation:lift 10s 1.26s ease-in-out infinite}@keyframes lift{0%,8%,100%{transform:translateY(0)}4%{transform:translateY(-4px)}}}</style>
+ <rect x="2" y="2" width="108" height="116" rx="16" fill="url(#paper)"/>
+ <g filter="url(#shade)" class="art"><path d="M27 10h42l16 16v58H27Z" fill="#fffef9" stroke="#b7ab9e"/><path d="M69 10v16h16" fill="#d0c6bb"/>
+ <path d="M35 24h22M35 31h28M35 42h42M35 48h36" stroke="#8c8076" stroke-width="2"/>
+ <rect x="21" y="56" width="57" height="21" rx="2" fill="#944432"/><text x="50" y="71" font-family="Arial" font-weight="bold" font-size="14" fill="white" text-anchor="middle">PDF</text></g>
+ <text x="56" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="600" fill="#31281e">Résumé</text>
+</svg>
