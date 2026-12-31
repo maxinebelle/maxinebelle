@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://maxinebelle-portfolio.vercel.app/#top"><strong>Open my portfolio ↗</strong></a>　 ·　 <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé</a>　 ·　 <a href="mailto:mariebellelariba@gmail.com">Email me</a>
+  <a href="https://maxinebelle-portfolio.vercel.app/#top"><strong>Open portfolio</strong></a> &nbsp;·&nbsp; <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="mailto:mariebellelariba@gmail.com">Email</a>
 </p>
 
 <p align="center">
@@ -41,6 +41,8 @@ Open a book below to read about my work, or [browse the interactive shelf](https
 <details>
 <summary><strong>01　SafeTrack</strong>　·　A smartwatch and a guardian’s phone</summary>
 
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/safetrack/"><img src="previews/books/safetrack.webp" alt="Open the SafeTrack case study" width="520"></a></p>
+
 I worked on device pairing, location tracking and notifications for our team’s child safety prototype. I tested whether a guardian received an alert when a device entered or left a safe zone.
 
 [Open SafeTrack ↗](https://maxinebelle-portfolio.vercel.app/safetrack/)
@@ -49,6 +51,8 @@ I worked on device pairing, location tracking and notifications for our team’s
 
 <details>
 <summary><strong>02　QueueFree</strong>　·　A digital ticket for campus offices</summary>
+
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/queuefree/"><img src="previews/books/queuefree.webp" alt="Open the QueueFree case study" width="520"></a></p>
 
 Students choose an office, take a ticket and see their place in line. Staff can call the next ticket at their window. The app uses React and Firebase.
 
@@ -61,6 +65,8 @@ Students choose an office, take a ticket and see their place in line. Staff can 
 <details>
 <summary><strong>03　Hotel Booking System</strong>　·　Inside a Laravel application</summary>
 
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/hotel/"><img src="previews/books/hotel.webp" alt="Open the Hotel Booking System case study" width="520"></a></p>
+
 I used this coursework project to study how a PHP application is organized and how Laravel, Jetstream and Livewire fit together.
 
 [Open Hotel Booking System ↗](https://maxinebelle-portfolio.vercel.app/hotel/)
@@ -69,6 +75,8 @@ I used this coursework project to study how a PHP application is organized and h
 
 <details>
 <summary><strong>04　RoomAR</strong>　·　Choosing furniture in a room preview</summary>
+
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/design/"><img src="previews/books/design.webp" alt="Open the RoomAR case study" width="520"></a></p>
 
 I designed six Figma screens for browsing furniture, scanning a room and saving designs. The furniture builder keeps the preview beside the finish options so you can compare materials without leaving the room.
 
@@ -81,7 +89,7 @@ I designed six Figma screens for browsing furniture, scanning a room and saving 
 <a href="https://maxinebelle-portfolio.vercel.app/#notes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/notes-still.webp"><img src="previews/notes.webp" alt="Beyond the screen, my instant camera and photo journal" width="49%"></picture></a>
 </p>
 
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#designs">Explore the designs ↗</a>　 ·　 <a href="https://maxinebelle-portfolio.vercel.app/#notes">Open my journal ↗</a></p>
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#designs">View designs</a>　 ·　 <a href="https://maxinebelle-portfolio.vercel.app/#notes">Photo journal</a></p>
 
 ## Skills &amp; tools
 
@@ -134,7 +142,7 @@ Select a certificate to view it at full size. The Dean’s List Certificate of A
 
 </details>
 
-[Coursework and TOPCIT Level 2](https://maxinebelle-portfolio.vercel.app/#education) · [View all honors ↗](https://maxinebelle-portfolio.vercel.app/#honors)
+[Coursework & TOPCIT](https://maxinebelle-portfolio.vercel.app/#education) · [View honors](https://maxinebelle-portfolio.vercel.app/#honors)
 
 ## GitHub activity
 
@@ -146,7 +154,7 @@ Each tile represents one day. Taller buildings mark days with more contributions
 
 I’m looking for an **IT internship** where I can help build and test applications.
 
-[mariebellelariba@gmail.com](mailto:mariebellelariba@gmail.com) · [Résumé (PDF)](https://maxinebelle-portfolio.vercel.app/resume.pdf) · [Contact](https://maxinebelle-portfolio.vercel.app/#contact)
+[mariebellelariba@gmail.com](mailto:mariebellelariba@gmail.com) · [Résumé](https://maxinebelle-portfolio.vercel.app/resume.pdf)
 
 > *Faith it till you make it.*
 
