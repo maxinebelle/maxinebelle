@@ -1,75 +1,34 @@
 <!-- portfolio:start -->
 
-<a href="https://maxinebelle-portfolio.vercel.app/#top"><img src="previews/folio.svg" alt="Marie Belle D. Lariba · IT student in Cebu, Philippines · Open my portfolio" width="100%"></a>
+<a href="https://maxinebelle-portfolio.vercel.app/#top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.jpg"><img src="previews/cover.webp" alt="Marie Belle D. Lariba · Open my portfolio" width="100%"></picture></a>
+<a href="https://maxinebelle-portfolio.vercel.app/#skills"><img src="previews/interests.svg" alt="Software development · Quality assurance testing · Data analytics · Cybersecurity" width="100%"></a>
+
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#top"><strong>Open portfolio ↗</strong></a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé</a> &thinsp;·&thinsp; <a href="mailto:mariebellelariba@gmail.com">Email</a></p>
+
+<a href="https://maxinebelle-portfolio.vercel.app/#about"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="previews/about-mobile-still.webp"><source media="(max-width: 640px)" srcset="previews/about-mobile.webp"><source media="(prefers-reduced-motion: reduce)" srcset="previews/about-still.webp"><img src="previews/about.webp" alt="Hello, I’m Marie Belle. I’m a fourth-year IT student in Cebu. I build and test software, from digital queues to smartwatch alerts." width="100%"></picture></a>
+<a href="https://maxinebelle-portfolio.vercel.app/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/work-still.webp"><img src="previews/work.webp" alt="Selected work · Browse my interactive bookshelf" width="100%"></picture></a>
+
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/safetrack/">SafeTrack</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/queuefree/">QueueFree</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/hotel/">Hotel&nbsp;Booking</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/design/">RoomAR</a></p>
 
 <p align="center">
-  <a href="https://maxinebelle-portfolio.vercel.app/#top"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://maxinebelle-portfolio.vercel.app/#work">Projects</a> &nbsp;·&nbsp; <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="mailto:mariebellelariba@gmail.com">Email</a>
+<a href="https://maxinebelle-portfolio.vercel.app/#designs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/roomar-still.webp"><img src="previews/roomar.webp" alt="Explore my RoomAR interface designs in Figma" width="408"></picture></a>
+<a href="https://maxinebelle-portfolio.vercel.app/#notes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/journal-still.webp"><img src="previews/journal.webp" alt="Beyond the screen · Open my photo journal" width="408"></picture></a>
 </p>
 
-I’m **Marie Belle**, a fourth-year IT student in Lapu-Lapu City, Cebu. I’m looking for an **IT internship** where I can help build and test software.
-
-In [QueueFree](https://maxinebelle-portfolio.vercel.app/queuefree/), students can take a digital ticket and follow their place in line from anywhere on campus. For our [SafeTrack](https://maxinebelle-portfolio.vercel.app/safetrack/) capstone, I tested whether a guardian’s phone received an alert when a child’s watch left a safe zone.
-
-<a href="https://maxinebelle-portfolio.vercel.app/#work"><img src="previews/shelf.svg" alt="01 · Selected work" width="100%"></a>
-
-<a href="https://maxinebelle-portfolio.vercel.app/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/library-still.webp"><img src="previews/library.webp" alt="Open my interactive bookshelf on the website" width="100%"></picture></a>
-
-Choose a title to open its pages here, or [browse the bookshelf](https://maxinebelle-portfolio.vercel.app/#work).
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#designs">Design explorations</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/#notes">Photo journal</a></p>
 
 <details>
-<summary><strong>01　SafeTrack</strong> · Smartwatch alerts</summary>
+<summary><strong>My role in each project</strong></summary>
 
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/safetrack/"><img src="previews/books/safetrack.webp" alt="Open the SafeTrack case study" width="520"></a></p>
-
-Our team paired a child’s smartwatch with a guardian’s phone. I worked on device pairing, location tracking and notifications. I tested whether guardians received an alert both when the watch entered a safe zone and when it left.
-
-[View SafeTrack ↗](https://maxinebelle-portfolio.vercel.app/safetrack/)
+- **SafeTrack** · For our capstone, I worked on device pairing, location tracking and notifications. I tested whether a guardian’s phone received an alert when a child’s watch entered or left a safe zone.
+- **QueueFree** · Students take a digital ticket and follow their place in a campus queue. The app uses React and Firebase. [Try it](https://queuefree-six.vercel.app/) · [Source code](https://github.com/maxinebelle/queuefree)
+- **Hotel Booking System** · I studied how a Laravel application organizes its PHP code and how Jetstream and Livewire fit together.
+- **RoomAR** · I designed six Figma screens for browsing furniture, previewing a room and comparing finishes.
 
 </details>
 
 <details>
-<summary><strong>02　QueueFree</strong> · Campus queues</summary>
-
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/queuefree/"><img src="previews/books/queuefree.webp" alt="Open the QueueFree case study" width="520"></a></p>
-
-Students choose a campus office, take a digital ticket and follow their place in line. At the counter, staff can call and finish tickets for their window. The app uses React and Firebase.
-
-[View QueueFree ↗](https://maxinebelle-portfolio.vercel.app/queuefree/) · [Live app](https://queuefree-six.vercel.app/) · [Source](https://github.com/maxinebelle/queuefree)
-
-</details>
-
-<details>
-<summary><strong>03　Hotel Booking System</strong> · Laravel</summary>
-
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/hotel/"><img src="previews/books/hotel.webp" alt="Open the Hotel Booking System case study" width="520"></a></p>
-
-I used this coursework project to study how a PHP application is organized and how Laravel, Jetstream and Livewire fit together.
-
-[View Hotel Booking System ↗](https://maxinebelle-portfolio.vercel.app/hotel/)
-
-</details>
-
-<details>
-<summary><strong>04　RoomAR</strong> · Furniture design in Figma</summary>
-
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/design/"><img src="previews/books/design.webp" alt="Open the RoomAR case study" width="520"></a></p>
-
-I designed six Figma screens for a furniture catalog, room scanning, customization and saved designs. The prototype shows how someone could go from browsing a room to choosing a piece of furniture for it.
-
-[View RoomAR ↗](https://maxinebelle-portfolio.vercel.app/design/)
-
-</details>
-
-<a href="https://maxinebelle-portfolio.vercel.app/#skills"><img src="previews/studio.svg" alt="02 · Inside my toolkit" width="100%"></a>
-
-I work with **JavaScript** on the web, **SQL** for data and **Figma** for interface design. In **RoomAR**, I put the material options beside the room preview so people could compare finishes without switching screens.
-
-<p align="center">
-<a href="https://maxinebelle-portfolio.vercel.app/#designs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/design-still.webp"><img src="previews/design.webp" alt="Explore the RoomAR interface studies in my portfolio" width="86%"></picture></a>
-</p>
-
-<details>
-<summary><strong>Tools by category</strong></summary>
+<summary><strong>Skills &amp; tools</strong></summary>
 
 - **Programming & web** — HTML, CSS, JavaScript, Python, SQL
 - **Databases** — MySQL, Microsoft Access
@@ -77,23 +36,23 @@ I work with **JavaScript** on the web, **SQL** for data and **Figma** for interf
 - **Development & version control** — Visual Studio, Visual Studio Code, Git, GitHub
 - **Networking & simulation** — Cisco Packet Tracer, Tinkercad
 
-[View my skills](https://maxinebelle-portfolio.vercel.app/#skills)
+[Explore my toolkit](https://maxinebelle-portfolio.vercel.app/#skills)
 
 </details>
 
-<a href="https://maxinebelle-portfolio.vercel.app/#education"><img src="previews/study.svg" alt="03 · Education &amp; honors" width="100%"></a>
-
-**BS in Information Technology**<br>
-University of Cebu–Lapu-Lapu and Mandaue · Expected graduation in 2027
-
-- **Dean’s Lister from first through third year** and CHED Merit Scholarship grantee. I ranked among the top 20 first-year BSIT Dean’s Listers in the first semester of AY 2023–2024.
-- **Third place** in the UCLM UI/UX Figma Competition. I also participated in the 12th UC ICT Congress UI/UX Competition.
-- **CCS-CARES Secretary** in AY 2024–2025 and a volunteer with the Computer Literacy Program.
-
 <details>
-<summary><strong>Browse my certificates</strong></summary>
+<summary><strong>Education, honors &amp; certificates</strong></summary>
 
-The Dean’s List Certificate of Achievement covers the first semester of AY 2024–2025. Select any document to see it at full size.
+**BS in Information Technology** · Expected graduation in 2027<br>
+University of Cebu–Lapu-Lapu and Mandaue
+
+- **Dean’s Lister from first through third year** and CHED Merit Scholarship grantee. I placed in the top 20 among first-year BSIT Dean’s Listers in the first semester of AY 2023–2024.
+- **Third place** in the UCLM UI/UX Figma Competition and participant in the 12th UC ICT Congress UI/UX Competition.
+- **CCS-CARES Secretary** in AY 2024–2025 and volunteer with the Computer Literacy Program.
+
+[Coursework & TOPCIT](https://maxinebelle-portfolio.vercel.app/#education) · [Leadership & honors](https://maxinebelle-portfolio.vercel.app/#honors)
+
+The Dean’s List Certificate of Achievement covers the first semester of AY 2024–2025. Select a certificate to see it at full size.
 
 **Academic honors**
 
@@ -113,21 +72,8 @@ The Dean’s List Certificate of Achievement covers the first semester of AY 202
 
 </details>
 
-[Coursework & TOPCIT](https://maxinebelle-portfolio.vercel.app/#education) · [Honors & service](https://maxinebelle-portfolio.vercel.app/#honors)
+<a href="mailto:mariebellelariba@gmail.com"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="previews/contact-mobile-still.webp"><source media="(max-width: 640px)" srcset="previews/contact-mobile.webp"><source media="(prefers-reduced-motion: reduce)" srcset="previews/contact-still.webp"><img src="previews/contact.webp" alt="Say hello · I’m looking for an IT internship where I can help build and test software." width="100%"></picture></a>
 
-<a href="https://maxinebelle-portfolio.vercel.app/#notes"><img src="previews/journal.svg" alt="04 · Beyond the screen" width="100%"></a>
-
-I write things down when I’m overthinking. On quieter evenings, I pick up a book or watch a horror movie that makes the evening a little less quiet.
-
-<p align="center">
-<a href="https://maxinebelle-portfolio.vercel.app/#notes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/notes-still.webp"><img src="previews/notes.webp" alt="Open my instant-camera journal" width="59%"></picture></a>
-<a href="https://maxinebelle-portfolio.vercel.app/#about"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/portrait-still.webp"><img src="previews/portrait.webp" alt="The portrait window in my portfolio" width="39%"></picture></a>
-</p>
-
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#notes">Photo journal</a> &nbsp;·&nbsp; <a href="https://maxinebelle-portfolio.vercel.app/#about">About me</a></p>
-
-<a href="mailto:mariebellelariba@gmail.com"><img src="previews/letter.svg" alt="Get in touch · Email Marie Belle" width="100%"></a>
-
-[mariebellelariba@gmail.com](mailto:mariebellelariba@gmail.com) · [Résumé](https://maxinebelle-portfolio.vercel.app/resume.pdf)
+<p align="center"><a href="mailto:mariebellelariba@gmail.com">mariebellelariba@gmail.com</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé (PDF)</a></p>
 
 <!-- portfolio:end -->

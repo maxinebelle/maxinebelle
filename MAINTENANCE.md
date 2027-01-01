@@ -1,8 +1,9 @@
 # Profile maintenance
 
-The [GitHub profile](https://github.com/maxinebelle) links to [my portfolio](https://maxinebelle-portfolio.vercel.app/#top). The profile opens on the illustrated book cover and links directly to the website after the opening sequence.
+The profile starts with the [portfolio landing page](https://maxinebelle-portfolio.vercel.app/#top). Each animation links to the matching section, project or email address. The full interactions run on the website.
 
-1. Clone [maxinebelle/portfolio](https://github.com/maxinebelle/portfolio) and this repository into sibling directories. Use Node.js 24 and run `npm ci` in the portfolio directory.
-2. Edit the biography, projects and tools in `app/content.ts`, awards in `app/recognition.ts` and profile text in `profile.mjs`. Keep the years of Dean’s List recognition separate from the term on each certificate.
-3. Use `node scripts/profile-art.mjs` to recreate the illustrated cover, chapter titles and envelope. The artwork embeds the website’s typefaces and licenses and uses the original portrait. Use `node scripts/profile-books.mjs` with the website running on port 3000 and Edge installed to refresh the four open books. Set `TEST_URL` to capture another deployment.
-4. Run `npm run profile -- --write` to copy certificate thumbnails and refresh the marked section of the README. Verify links, keyboard navigation, mobile layout and the still previews for reduced motion. Publish the two repositories separately.
+1. Clone [maxinebelle/portfolio](https://github.com/maxinebelle/portfolio) and this repository into sibling directories. Run the commands below in the portfolio directory using Node.js 24 and Microsoft Edge.
+2. Run `npm ci`, `npm run build` and `npm start`. In a second terminal, run `node scripts/profile-cover.mjs` to refresh the cover and `node scripts/profile-preview.mjs` for the other scenes. Set `TEST_URL` to use a different server.
+3. To update just one animation and its still, pass its name to the preview script. For example, `node scripts/profile-preview.mjs work` records the bookshelf. The other scenes are `about`, `roomar`, `journal`, `contact`, `about-mobile` and `contact-mobile`. The scrolling interests strip is a standalone SVG with a reduced motion setting.
+4. Edit the profile text in `profile.mjs`, site content in `app/content.ts` and awards in `app/recognition.ts`. Keep the Dean’s List years separate from the semester on the certificate. Run `npm run profile -- --write` to copy certificate thumbnails and refresh the marked section of the README.
+5. Check the links, mobile layout, expandable sections and still previews for reduced motion. Publish the two repositories separately and verify the [public profile](https://github.com/maxinebelle).
