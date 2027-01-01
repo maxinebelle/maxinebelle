@@ -3,12 +3,12 @@
 <a href="https://maxinebelle-portfolio.vercel.app/#top"><picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.jpg"><img src="previews/cover.webp" alt="Marie Belle D. Lariba · Open my portfolio" width="100%"></picture></a>
 <a href="https://maxinebelle-portfolio.vercel.app/#skills"><img src="previews/interests.svg" alt="Software development · Quality assurance testing · Data analytics · Cybersecurity" width="100%"></a>
 
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#top"><strong>Open portfolio ↗</strong></a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé</a> &thinsp;·&thinsp; <a href="mailto:mariebellelariba@gmail.com">Email</a></p>
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/#top"><strong>Open portfolio</strong></a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/resume.pdf">Résumé</a> &thinsp;·&thinsp; <a href="mailto:mariebellelariba@gmail.com">Email</a></p>
 
 <a href="https://maxinebelle-portfolio.vercel.app/#about"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="previews/about-mobile-still.webp"><source media="(max-width: 640px)" srcset="previews/about-mobile.webp"><source media="(prefers-reduced-motion: reduce)" srcset="previews/about-still.webp"><img src="previews/about.webp" alt="Hello, I’m Marie Belle. I’m a fourth-year IT student in Cebu. I build and test software, from digital queues to smartwatch alerts." width="100%"></picture></a>
 <a href="https://maxinebelle-portfolio.vercel.app/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/work-still.webp"><img src="previews/work.webp" alt="Selected work · Browse my interactive bookshelf" width="100%"></picture></a>
 
-<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/safetrack/">SafeTrack</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/queuefree/">QueueFree</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/hotel/">Hotel&nbsp;Booking</a> &thinsp;·&thinsp; <a href="https://maxinebelle-portfolio.vercel.app/design/">RoomAR</a></p>
+<p align="center"><a href="https://maxinebelle-portfolio.vercel.app/safetrack/">SafeTrack</a>&nbsp;·&nbsp;<a href="https://maxinebelle-portfolio.vercel.app/queuefree/">QueueFree</a> &emsp; <a href="https://maxinebelle-portfolio.vercel.app/hotel/">Hotel&nbsp;Booking</a>&nbsp;·&nbsp;<a href="https://maxinebelle-portfolio.vercel.app/design/">RoomAR</a></p>
 
 <p align="center">
 <a href="https://maxinebelle-portfolio.vercel.app/#designs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="previews/roomar-still.webp"><img src="previews/roomar.webp" alt="Explore my RoomAR interface designs in Figma" width="408"></picture></a>
